@@ -212,4 +212,6 @@ Turning off camera capture controls later capture/initialization calls but does 
 
 ## License
 
-The app displays Copyright © 2026 Velvitty (Yeon). All rights reserved. There is no separate `LICENSE` file. Ask the repository owner about redistribution, commercial use or additional permissions.
+Copyright © 2026 Velvitty (Yeon). All rights reserved.
+
+Only people running the unmodified program alone for their own private, non-commercial purposes may do so free of charge. All other uses, including use for a group, for work or for commercial purposes, require a paid agreement in advance. See [LICENSE.md](LICENSE.md) for the full scope and exceptions.

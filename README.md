@@ -221,5 +221,7 @@ Manifest는 시작 경로 `./index.html`, 범위 `.`, 표시 모드 `standalone`
 
 ## 사용권
 
-앱에 Copyright © 2026 Velvitty(연. Yeon.). All rights reserved.가 표시되어 있습니다. 별도 `LICENSE` 파일은 없으므로 재배포·상업적 이용 등 추가 사용 범위는 저장소 소유자에게 확인하세요.
+Copyright © 2026 Velvitty(연. Yeon.). All rights reserved.
+
+개인이 혼자 사적·비영리 목적으로 원본 프로그램을 정상 실행할 때만 무료입니다. 단체·업무·상업적 이용을 포함한 그 밖의 이용에는 사전에 별도 유료 계약이 필요합니다. 자세한 범위와 예외는 [사용권 계약서](LICENSE.md)를 확인하세요.
 

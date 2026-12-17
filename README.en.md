@@ -214,4 +214,4 @@ Turning off camera capture controls later capture/initialization calls but does 
 
 Copyright © 2026 Velvitty (Yeon). All rights reserved.
 
-Only people running the unmodified program alone for their own private, non-commercial purposes may do so free of charge. All other uses, including use for a group, for work or for commercial purposes, require a paid agreement in advance. See [LICENSE.md](LICENSE.md) for the full scope and exceptions.
+Individual, private, non-commercial use and source code analysis are free. Business, group and commercial use, including work by freelancers and sole proprietors, requires a paid license in advance. Reverse engineering is prohibited even with a paid license. See [LICENSE.md](LICENSE.md) for the full scope and exceptions.
